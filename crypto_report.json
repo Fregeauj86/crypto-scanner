@@ -1,0 +1,62 @@
+[
+  {
+    "host": "example.com",
+    "ip": "23.192.228.80",
+    "tls_version": "TLSv1.3",
+    "cipher": "TLS_AES_256_GCM_SHA384",
+    "cipher_bits": 256,
+    "cert_notAfter": "Jan 15 23:59:59 2026 GMT",
+    "cert_days_left": 80,
+    "is_weak": false,
+    "notes": "Cert OK",
+    "security_grade": "A"
+  },
+  {
+    "host": "google.com",
+    "ip": "74.125.130.102",
+    "tls_version": "TLSv1.3",
+    "cipher": "TLS_AES_256_GCM_SHA384",
+    "cipher_bits": 256,
+    "cert_notAfter": "Dec 24 14:32:03 2025 GMT",
+    "cert_days_left": 58,
+    "is_weak": false,
+    "notes": "Cert OK",
+    "security_grade": "A"
+  },
+  {
+    "host": "rc4.badssl.com",
+    "ip": "104.154.89.105",
+    "tls_version": "",
+    "cipher": "",
+    "cipher_bits": "",
+    "cert_notAfter": "",
+    "cert_days_left": "",
+    "is_weak": true,
+    "notes": "TLS handshake fail: [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] sslv3 alert handshake failure (_ssl.c:1018)",
+    "security_grade": ""
+  },
+  {
+    "host": "sha1-intermediate.badssl.com",
+    "ip": "104.154.89.105",
+    "tls_version": "TLSv1.2",
+    "cipher": "ECDHE-RSA-AES128-GCM-SHA256",
+    "cipher_bits": 128,
+    "cert_notAfter": "May 30 23:59:59 2020 GMT",
+    "cert_days_left": -1976,
+    "is_weak": true,
+    "notes": "Certificate expired",
+    "security_grade": "F"
+  },
+  {
+    "host": "expired.badssl.com",
+    "ip": "104.154.89.105",
+    "tls_version": "TLSv1.2",
+    "cipher": "ECDHE-RSA-AES128-GCM-SHA256",
+    "cipher_bits": 128,
+    "cert_notAfter": "Apr 12 23:59:59 2015 GMT",
+    "cert_days_left": -3851,
+    "is_weak": true,
+    "notes": "Certificate expired",
+    "security_grade": "F"
+  }
+]

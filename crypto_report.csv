@@ -1,0 +1,6 @@
+host,ip,tls_version,cipher,cipher_bits,cert_notAfter,cert_days_left,is_weak,notes,security_grade
+example.com,23.192.228.80,TLSv1.3,TLS_AES_256_GCM_SHA384,256,Jan 15 23:59:59 2026 GMT,80,False,Cert OK,A
+google.com,74.125.130.102,TLSv1.3,TLS_AES_256_GCM_SHA384,256,Dec 24 14:32:03 2025 GMT,58,False,Cert OK,A
+rc4.badssl.com,104.154.89.105,,,,,,True,TLS handshake fail: [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] sslv3 alert handshake failure (_ssl.c:1018),
+sha1-intermediate.badssl.com,104.154.89.105,TLSv1.2,ECDHE-RSA-AES128-GCM-SHA256,128,May 30 23:59:59 2020 GMT,-1976,True,Certificate expired,F
+expired.badssl.com,104.154.89.105,TLSv1.2,ECDHE-RSA-AES128-GCM-SHA256,128,Apr 12 23:59:59 2015 GMT,-3851,True,Certificate expired,F

@@ -1,0 +1,5 @@
+example.com
+google.com
+rc4.badssl.com
+sha1-intermediate.badssl.com
+expired.badssl.com
